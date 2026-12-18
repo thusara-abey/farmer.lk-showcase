@@ -31,7 +31,7 @@ The forecasting service currently uses a historical seasonal median baseline wit
 
 **Frontend:** React, TypeScript, Vite, Tailwind CSS, Recharts  
 **Backend:** Python, FastAPI, Pydantic, async SQLAlchemy, Alembic  
-**Forecasting and AI:** pandas, scikit-learn, Gemini, retrieval-augmented generation  
+**Forecasting and AI:** pandas, scikit-learn, Gemini, retrieval-augmented generation(RAG)  
 **Data and storage:** PostgreSQL, pgvector, Supabase Storage  
 **Testing and deployment:** pytest, Vitest, Docker, Vercel
 
@@ -39,29 +39,29 @@ The forecasting service currently uses a historical seasonal median baseline wit
 
 ### Discover the platform
 
-![Public landing page](01-public-landing-hero.png)
+![Public landing page](screenshots/01-public-landing-hero.png)
 
 ### Explore market prices
 
-![Recent wholesale price trend](13-market-prices-recent-trend.png)
+![Recent wholesale price trend](screenshots/13-market-prices-recent-trend.png)
 
-![Seasonal crop price comparison](14-market-prices-seasonal-comparison.png)
+![Seasonal crop price comparison](screenshots/14-market-prices-seasonal-comparison.png)
 
 ### Compare forecasts and create a plan
 
-![Five-crop forecast input](19-forecast-create.png)
+![Five-crop forecast input](screenshots/19-forecast-create.png)
 
-![Estimated crop revenue comparison](21-forecast-revenue-comparison.png)
+![Estimated crop revenue comparison](screenshots/21-forecast-revenue-comparison.png)
 
-![Cultivation plan and lifecycle](27-plans-list-and-lifecycle.png)
+![Cultivation plan and lifecycle](screenshots/27-plans-list-and-lifecycle.png)
 
 ### Ask the AI assistant
 
-![Agricultural assistant response](34-ai-assistant-grounded-response.png)
+![Agricultural assistant response](screenshots/34-ai-assistant-grounded-response.png)
 
 ### Staff workspace
 
-![Wholesale price ingestion](39-staff-price-scraper.png)
+![Wholesale price ingestion](screenshots/39-staff-price-scraper.png)
 
 ## Try it
 
