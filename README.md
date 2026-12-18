@@ -65,7 +65,7 @@ The forecasting service currently uses a historical seasonal median baseline wit
 
 ## Try it
 
-Open the [live demo](https://green-path-three.vercel.app/). Farmer registration includes identity-document submission and staff review. Contact the project owner for access to a demo account(Email: thusaraabeyrathna@gmail.com).
+Open the [live demo](https://green-path-three.vercel.app/). Farmer registration includes identity-document submission and staff review. To quickly explore the web application use these demo credentials. (Email: Indrani123@gmail.com , password: Indrani123@rt)
 
 ## Notes
 
